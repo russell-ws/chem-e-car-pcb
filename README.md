@@ -1,7 +1,7 @@
 # UBC Chem-E-Car Controller PCB
 
 **Designed by:** Michael Tan and Russell Sumarno
-**Team:** UBC Chem-E-Car — Electrical Subteam  
+**Team:** UBC Chem-E-Car  
 **Competition:** AIChE Chem-E-Car Regional & National Competitions  
 **Results:** 1st place (2022, 2023, 2025) | 2nd place (2024)
 
